@@ -4,7 +4,7 @@
 Summary:	A command-line tool for auto-documenting MySQL Schema
 Name:		mysqldoc
 Version:	0.0.9
-Release:	5
+Release:	6
 Group:		System/Servers
 License:	GPL
 URL:		https://code.google.com/p/mysqldoc/
